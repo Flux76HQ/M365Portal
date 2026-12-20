@@ -4,71 +4,71 @@ packages:
   - e2e
 
 catalog:
-  '@axe-core/playwright': 4.13.0
-  '@azure/msal-node': 7.0.1
+  '@axe-core/playwright': 4.14.1
+  '@azure/msal-node': 7.2.4
   '@eslint/js': 10.0.1
-  '@fontsource-variable/inter': 5.3.0
-  '@fontsource/inter': 5.3.0
-  '@hono/node-server': 2.1.4
-  '@hono/zod-openapi': 1.6.3
-  '@hookform/resolvers': 5.9.1
-  '@mswjs/interceptors': 0.45.7
-  '@peculiar/x509': 2.1.0
-  '@playwright/test': 1.56.1
-  '@seriousme/openapi-schema-validator': 2.11.0
-  '@tailwindcss/vite': 4.3.3
-  '@tanstack/react-query': 5.104.1
-  '@tanstack/react-router': 1.170.42
-  '@tanstack/react-table': 9.2.8
-  '@tanstack/router-cli': 1.167.41
-  '@tanstack/router-plugin': 1.168.43
+  '@fontsource-variable/inter': 5.3.2
+  '@fontsource/inter': 5.3.2
+  '@hono/node-server': 2.1.13
+  '@hono/zod-openapi': 1.6.4
+  '@hookform/resolvers': 7.0.22
+  '@mswjs/interceptors': 0.45.15
+  '@peculiar/x509': 2.2.0
+  '@playwright/test': 1.66.0
+  '@seriousme/openapi-schema-validator': 2.12.0
+  '@tailwindcss/vite': 4.3.5
+  '@tanstack/react-query': 5.108.8
+  '@tanstack/react-router': 1.171.0
+  '@tanstack/react-table': 9.3.1
+  '@tanstack/router-cli': 1.168.2
+  '@tanstack/router-plugin': 1.170.1
   '@testing-library/dom': 10.4.2
-  '@testing-library/jest-dom': 7.0.1
+  '@testing-library/jest-dom': 8.0.0
   '@testing-library/react': 16.3.3
-  '@testing-library/user-event': 14.6.7
+  '@testing-library/user-event': 14.6.15
   '@types/better-sqlite3': 9.6.0
-  '@types/node': 22.20.5
+  '@types/node': 26.6.12
   '@types/opentype.js': 1.3.10
-  '@types/react': 19.3.0
+  '@types/react': 19.3.4
   '@types/react-dom': 19.3.0
-  '@vitejs/plugin-react': 6.1.2
-  better-sqlite3: 13.0.3
+  '@vitejs/plugin-react': 6.3.1
+  better-sqlite3: 13.2.0
   class-variance-authority: 0.7.1
   cmdk: 1.1.1
-  cn: 0.4.0
+  cn: 0.5.2
   drizzle-kit: 0.31.11
   drizzle-orm: 0.45.4
   esbuild: 0.28.2
-  eslint: 10.12.0
-  eslint-config-prettier: 10.1.8
+  eslint: 10.17.0
+  eslint-config-prettier: 10.2.0
   eslint-plugin-jsx-a11y: 6.10.2
   eslint-plugin-react-hooks: 7.1.1
-  globals: 17.13.0
-  happy-dom: 20.14.6
-  hono: 4.13.13
-  jose: 6.2.12
+  globals: 17.15.0
+  happy-dom: 21.0.4
+  hono: 5.0.3
+  jose: 6.3.1
   libsodium-wrappers: 0.8.4
-  lighthouse: 13.5.0
-  lucide-react: 1.55.0
-  motion: 14.1.0
-  msw: 3.0.3
-  opentype.js: 2.0.0
+  lighthouse: 13.9.0
+  lucide-react: 1.94.0
+  motion: 15.0.3
+  msw: 3.0.11
+  opentype.js: 2.0.2
   pino: 10.4.0
-  prettier: 3.9.10
+  prettier: 3.10.3
   radix-ui: 1.7.0
-  react: 19.3.0
-  react-dom: 19.3.0
-  react-hook-form: 7.89.0
+  react: 19.3.1
+  react-dom: 19.3.1
+  react-hook-form: 7.93.0
   reflect-metadata: 0.2.2
   saxes: 6.0.0
-  sharp: 0.35.5
-  tailwindcss: 4.3.3
-  tsx: 4.23.15
+  sharp: 0.35.6
+  tailwindcss: 4.3.5
+  tsx: 4.23.16
   typescript: 6.0.3
-  typescript-eslint: 8.71.1
-  vite: 8.3.4
-  vitest: 5.0.3
-  zod: 4.6.5
+  typescript-eslint: 8.76.0
+  vite: 8.4.4
+  vitest: 5.1.2
+  zod: 4.6.7
 
 # Every version is pinned once, in the catalog above: `pnpm add` records the pin here and writes
 # "catalog:" into package.json, and a version that differs from the catalog entry is rejected.
