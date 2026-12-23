@@ -45,7 +45,7 @@ catalog:
   eslint-plugin-react-hooks: 7.1.1
   globals: 17.13.0
   happy-dom: 20.14.6
-  hono: 4.13.13
+  hono: 4.13.26
   jose: 6.2.12
   libsodium-wrappers: 0.8.4
   lighthouse: 13.5.0
